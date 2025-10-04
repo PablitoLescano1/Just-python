@@ -17,6 +17,7 @@ list = [ "Stefano", 170, 170, 0.0, True, [], True ]
 
 tuple = ( "Stefano", 170, 170, 0.0, True, [], True )
 
+
 # conjuntos: un conjunto son todos los datos que se encuentren dentro de llaves {}
     # No permite duplicados → los elementos repetidos se eliminan automáticamente.
     # No tiene orden ni índices → no se accede con [] como en listas.
@@ -24,6 +25,7 @@ tuple = ( "Stefano", 170, 170, 0.0, True, [], True )
     # Permite tipos de datos inmutables como elementos (enteros, strings, tuplas…), pero no listas ni otros sets.
 
 set = { "Stefano", 170, 0.0, True }
+
 
 # diccionarios: son todos los datos clave:valor dentro de llaves {}
     # Es una colección de pares clave:valor.
