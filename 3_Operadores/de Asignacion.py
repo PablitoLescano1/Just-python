@@ -13,4 +13,8 @@ x //= 2      # Equivalente a x = x // 2 (división entera)
 x %= 3       # Equivalente a x = x % 3 (módulo)
 x **= 2      # Equivalente a x = x ** 2 (potencia)
 
+
+print()
+
+
 # Todos los operadores combinados modifican directamente el valor de la variable existente

@@ -17,6 +17,10 @@ print(lista1 is lista2)      # False → aunque tengan los mismos valores, son l
 print(lista1 is lista3)      # True → lista3 referencia al mismo objeto que lista1
 print(lista1 is not lista2)  # True → no son el mismo objeto
 
+
+print()
+
+
 # 'is' devuelve True si ambos apuntan al mismo objeto en memoria.
 # 'is not' devuelve True si son objetos distintos.
 # Es distinto de '==', que compara valores, no identidades.

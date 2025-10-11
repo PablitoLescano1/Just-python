@@ -16,13 +16,14 @@ print(a != 10)  # False
 print(a > b)    # True
 print(b > a)    # False
 
+# Mayor o igual que (>=): devuelve True si el valor de la izquierda es mayor o igual
+print(a >= b)   # True
+print(a >= 10)  # True
+
 # Menor que (<): devuelve True si el valor de la izquierda es menor
 print(a < b)    # False
 print(b < a)    # True
 
-# Mayor o igual que (>=): devuelve True si el valor de la izquierda es mayor o igual
-print(a >= b)   # True
-print(a >= 10)  # True
 
 # Menor o igual que (<=): devuelve True si el valor de la izquierda es menor o igual
 print(a <= b)   # False

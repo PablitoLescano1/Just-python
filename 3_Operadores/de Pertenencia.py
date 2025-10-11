@@ -19,5 +19,9 @@ print("Ana" in edades)         # True → clave "Ana" existe
 print(25 in edades)            # False → no busca valores
 print("Pedro" not in edades)   # True → clave "Pedro" no existe
 
+
+print()
+
+
 # 'in' devuelve True si el valor está en la colección, False si no.
 # 'not in' devuelve True si el valor no está en la colección

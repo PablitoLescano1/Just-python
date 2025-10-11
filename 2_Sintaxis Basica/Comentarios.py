@@ -6,6 +6,9 @@
 # Solo afecta el texto hasta el final de esa línea.
 
 
+print()
+
+
 # Esto es un comentario de una sola línea
 
 '''
@@ -21,6 +24,10 @@ es un comentario
 de múltiples líneas
 """
 
+
+print()
+
+
 # También se puede comentar código:
 # x = 1
 # y = 1
@@ -28,6 +35,10 @@ de múltiples líneas
 
 # O agregar un comentario al final de una línea de código:
 x = 0  # Variable inicializada en cero
+
+
+print()
+
 
 # Además, existen etiquetas comunes para organizar tareas o recordatorios dentro del código:
 # TODO: terminar esta función

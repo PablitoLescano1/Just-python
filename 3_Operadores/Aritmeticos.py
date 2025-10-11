@@ -24,6 +24,9 @@ print(a % b)  # 0
 print(a ** b)  # 100000
 
 
+print()
+
+
 # La jerarquía entre operadores es:
 # 1: paréntesis
 # 2: exponenciación

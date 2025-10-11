@@ -12,6 +12,9 @@ a, b, c = 1, 2, 3  # Tené en cuenta el índice de cada nombre y valor.
 a = b = c = 0
 
 
+print()
+
+
 # Podés cambiar el valor de una variable en cualquier momento.
 x = 1
 x = x + 1  # x = 2
@@ -20,6 +23,9 @@ x = x + 1  # x = 2
 x = 1      # int
 x = 'Hola' # str
 print(x)   # Hola
+
+
+print()
 
 
 # A la hora de nombrar las variables hay que tener en cuenta varias cosas:
@@ -39,16 +45,25 @@ APELLIDO = 'BERTONE'
 # Las tres variables son diferentes aunque se llamen igual.
 
 
+print()
+
+
+# Una buena práctica es usar nombres descriptivos.
 # Se recomienda usar el formato snake_case para nombrar variables.
 max_usuarios = 100
 dias_anuales = 365
-# Una buena práctica es usar nombres descriptivos.
+
+
+print()
 
 
 # En Python no existen las constantes (variables que no cambian su valor nunca),
 # pero se suele escribir en mayúsculas para referirse a ellas.
 PI = 3.1416
 HORAS_DIARIAS = 24
+
+
+print()
 
 
 # Uso del guion bajo (_) como variable temporal o de descarte
@@ -63,6 +78,9 @@ for _ in range(3):
 # También puede combinarse con * para ignorar varios valores
 primero, *_, ultimo = [1, 2, 3, 4, 5]
 print(primero, ultimo)  # 1 5
+
+
+print()
 
 
 # Las variables pueden ser mutables o inmutables, cada una con propiedades diferentes:
