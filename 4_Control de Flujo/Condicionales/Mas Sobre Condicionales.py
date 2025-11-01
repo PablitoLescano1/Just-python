@@ -5,22 +5,28 @@ edad = 17
 mensaje = "Mayor de edad" if edad >= 18 else "Menor de edad"
 print(mensaje)
 
+
 numero = 10
 resultado = "Par" if numero % 2 == 0 else "Impar"
 print(resultado)
 
+
 nota = 8
-estado = "Aprobado" if nota >= 6 and nota <= 10 else "Reprobado"
+estado = "Aprobado" if 6 <= nota <= 10 else "Reprobado"
 print(estado)
+
 
 def verificar_numero(n):
     return "Positivo" if n > 0 else "Negativo o cero"
 
+
 print(verificar_numero(5))
 print(verificar_numero(-2))
 
+
 x = 4
 print("Mayor que 5" if x > 5 else "Menor o igual a 5")
+
 
 # Incluso se pueden anidar condicionales ternarios
 edad = 20
@@ -34,13 +40,14 @@ print()
 
 # Uso de if con valores que se evalúan como True o False
 # Falsy: False, 0, 0.0, '', [], {}, None
-# Truthy: todo lo demás
+# Truthy: cualquier otro valor distinto de los anteriores
 
 texto = ""
 if texto:
     print("El texto no está vacío")
 else:
     print("El texto está vacío")
+
 
 numero = 0
 if numero:
@@ -52,7 +59,7 @@ else:
 print()
 
 
-# Errores comunes en condicionales:
+# Errores comunes en condicionales
 
 # 1. Usar '=' en lugar de '==' en la condición
 # if x = 5:  # Incorrecto: '=' asigna, no compara

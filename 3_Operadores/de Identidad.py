@@ -1,5 +1,6 @@
-# Los operadores de identidad en Python:
-# Se usan para comparar si dos variables hacen referencia al mismo objeto en memoria, no solo si sus valores son iguales.
+# Operadores de identidad
+# Se usan para comparar si dos variables hacen referencia al mismo objeto en memoria,
+# no solo si sus valores son iguales.
 
 # Ejemplo con enteros
 a = 5
@@ -8,6 +9,7 @@ c = 10
 print(a is b)      # True → a y b apuntan al mismo objeto en memoria
 print(a is c)      # False → a y c son objetos distintos
 print(a is not c)  # True → a y c no son el mismo objeto
+
 
 # Ejemplo con listas
 lista1 = [1, 2, 3]

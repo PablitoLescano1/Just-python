@@ -1,5 +1,5 @@
 # Los comentarios en Python son muy importantes.
-# Ayudan a otros programadores, además de a ti mismo.
+# Ayudan a otros programadores, además de a vos mismo.
 # La computadora no los interpreta; sirven únicamente como notas o explicaciones dentro del código.
 
 # Se usa el símbolo # al inicio o en cualquier parte de la línea.
@@ -23,6 +23,9 @@ también
 es un comentario
 de múltiples líneas
 """
+
+# Nota: las comillas triples (''' o """) crean cadenas de texto multilínea.
+# Si no se asignan a una variable, Python las ignora, pero técnicamente no son comentarios.
 
 
 print()

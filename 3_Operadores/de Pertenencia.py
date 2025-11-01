@@ -1,4 +1,4 @@
-# Operadores de pertenencia en Python
+# Operadores de pertenencia
 # Se usan para verificar si un valor está presente o no dentro de una colección
 
 # Ejemplos con listas
@@ -7,11 +7,13 @@ print(3 in numeros)        # True → 3 está en la lista
 print(6 in numeros)        # False → 6 no está en la lista
 print(6 not in numeros)    # True → 6 no está en la lista
 
+
 # Ejemplos con strings
 palabra = "Python"
 print("P" in palabra)      # True → "P" está en la palabra
 print("x" in palabra)      # False → "x" no está en la palabra
 print("x" not in palabra)  # True → "x" no está en la palabra
+
 
 # Ejemplo con diccionarios (verifica las claves, no los valores)
 edades = {"Ana": 25, "Luis": 30}

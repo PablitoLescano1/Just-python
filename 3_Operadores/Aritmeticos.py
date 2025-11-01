@@ -1,34 +1,36 @@
-# Operadores aritméticos en Python
+# Operadores aritméticos
 
-# Suma (+): suma dos números.
 a = 10
 b = 5
-print(a + b)  # 15
 
-# Resta (-): resta el segundo número del primero.
-print(a - b)  # 5
 
-# Multiplicación (*): multiplica dos números.
-print(a * b)  # 50
+# Suma (+): suma dos números
+print(a + b)  # Muestra: 15
 
-# División (/): divide el primer número entre el segundo, siempre devuelve float.
-print(a / b)  # 2.0
+# Resta (-): resta el segundo número del primero
+print(a - b)  # Muestra: 5
 
-# División entera (//): divide y devuelve la parte entera.
-print(a // b)  # 2
+# Multiplicación (*): multiplica dos números
+print(a * b)  # Muestra: 50
 
-# Módulo (%): devuelve el residuo de la división.
-print(a % b)  # 0
+# División (/): divide el primer número entre el segundo, siempre devuelve float
+print(a / b)  # Muestra: 2.0
 
-# Potencia (**): eleva el primer número a la potencia del segundo.
-print(a ** b)  # 100000
+# División entera (//): divide y devuelve la parte entera
+print(a // b)  # Muestra: 2
+
+# Módulo (%): devuelve el residuo de la división
+print(a % b)  # Muestra: 0
+
+# Potencia (**): eleva el primer número a la potencia del segundo
+print(a ** b)  # Muestra: 100000
 
 
 print()
 
 
-# La jerarquía entre operadores es:
-# 1: paréntesis
-# 2: exponenciación
-# 3: divisiones y multiplicación
-# 4: suma y resta
+# Jerarquía de operadores aritméticos en Python:
+# 1: paréntesis ()
+# 2: exponenciación **
+# 3: multiplicación *, división /, división entera //, módulo %
+# 4: suma + y resta -

@@ -6,7 +6,7 @@ edad = 20            # La variable llamada 'edad' tiene como valor 20.
 numeros = [1, 2, 3]  # La variable llamada 'numeros' tiene como valor una lista con números.
 
 # Podés definir muchas variables en una sola línea.
-a, b, c = 1, 2, 3  # Tené en cuenta el índice de cada nombre y valor.
+a, b, c = 1, 2, 3  # Se asigna 1 a 'a', 2 a 'b' y 3 a 'c'.
 
 # Podés definir muchas variables con un mismo valor sin tener que repetirlo.
 a = b = c = 0
@@ -17,18 +17,18 @@ print()
 
 # Podés cambiar el valor de una variable en cualquier momento.
 x = 1
-x = x + 1  # x = 2
+x = x + 1  # Ahora x = 2
 
 # Incluso podés cambiar el tipo de variable.
 x = 1      # int
 x = 'Hola' # str
-print(x)   # Hola
+print(x)   # Muestra: Hola
 
 
 print()
 
 
-# A la hora de nombrar las variables hay que tener en cuenta varias cosas:
+# Reglas para nombrar variables:
 
 # No pueden empezar con números:
 # 3tres = 3     # Error
@@ -42,14 +42,14 @@ print()
 apellido = 'bertone'
 Apellido = 'Bertone'
 APELLIDO = 'BERTONE'
-# Las tres variables son diferentes aunque se llamen igual.
+# Las tres variables son diferentes aunque se llamen parecido.
 
 
 print()
 
 
-# Una buena práctica es usar nombres descriptivos.
-# Se recomienda usar el formato snake_case para nombrar variables.
+# Buena práctica: usar nombres descriptivos
+# Se recomienda usar snake_case(guiones bajos a cambio de espacios) para nombrar variables.
 max_usuarios = 100
 dias_anuales = 365
 
@@ -68,16 +68,17 @@ print()
 
 # Uso del guion bajo (_) como variable temporal o de descarte
 # Se utiliza cuando no necesitamos usar un valor o resultado.
-# Es una convención, no una regla: Python permite usar '_' como cualquier variable,
+# Es una convención: Python permite usar '_' como cualquier variable,
 # pero por claridad se reserva para indicar "valor que no se usa".
 
 x, _ = (1, 2)  # Ignoramos el segundo valor
 for _ in range(3):
     print("Hola")  # No nos interesa el índice del bucle
 
+
 # También puede combinarse con * para ignorar varios valores
 primero, *_, ultimo = [1, 2, 3, 4, 5]
-print(primero, ultimo)  # 1 5
+print(primero, ultimo)  # Muestra: 1 5
 
 
 print()
